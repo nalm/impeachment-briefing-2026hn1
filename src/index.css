@@ -140,6 +140,22 @@ input {
   gap: 1.1rem;
 }
 
+.visit-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem 1rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 1rem;
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+.visit-stats .v3-ghost-btn {
+  min-height: 40px;
+}
+
 .v3-kicker {
   display: block;
   font-family: var(--font-mono);

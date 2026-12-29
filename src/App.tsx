@@ -7,6 +7,7 @@ import { SemicircleBenchSVG } from './components/SemicircleBenchSVG';
 import { BalanceScaleSVG } from './components/BalanceScaleSVG';
 import { GroundDetailSheet } from './components/GroundDetailSheet';
 import { HearingTimelineView } from './components/HearingTimelineView';
+import { VisitStats } from './components/VisitStats';
 import { CaseInfoModal } from './components/CaseInfoModal';
 
 function fmtMonthDay(d: Date) {
@@ -318,6 +319,7 @@ export default function App() {
         </div>
           </>
         )}
+        <VisitStats />
       </main>
 
       {/* Slide-over Ground Detail Sheet (Only visible on click) */}
