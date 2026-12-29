@@ -981,6 +981,63 @@ input[type='range'].editorial-range::-moz-range-thumb {
   color: #ffffff;
 }
 
+/* Keep every header action visible, with a separate row for the mode switch. */
+@media (max-width: 840px) {
+  .v3-header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.5rem;
+    padding-block: 0.6rem;
+  }
+  .v3-header-actions {
+    grid-area: 1 / 2;
+    white-space: nowrap;
+  }
+  .v3-header-actions .v3-ghost-btn {
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+  }
+  .v3-mode-switch {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+  }
+  .v3-mode-btn {
+    min-height: 44px;
+    padding-inline: 0.45rem;
+  }
+}
+@media (max-width: 600px) {
+  .v3-header-inner {
+    padding-inline: 0.9rem;
+  }
+}
+@media (max-width: 490px) {
+  .v3-brand {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+  }
+  .v3-case-tag {
+    padding-block: 0.1rem;
+  }
+  .v3-title {
+    font-size: clamp(0.98rem, 4.35vw, 1.12rem);
+  }
+  .v3-header-actions {
+    gap: 0.3rem;
+  }
+  .v3-header-actions .v3-ghost-btn {
+    flex-direction: column;
+    gap: 0.2rem;
+    border-radius: 10px;
+    padding: 0.25rem 0.32rem;
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+}
+
 /* Procedural Hearing Timeline View */
 .v3-timeline-view {
   display: flex;
